@@ -1,0 +1,8 @@
+float64 distance_m
+float64 speed_mps
+---
+float64 traveled_m
+string reason
+---
+float64 traveled_m
+float64 progress_pct
